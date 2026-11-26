@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Scarlet" type="BazelRunConfigurationType">
+    <bsp-state handler-provider-id="CcRunHandlerProvider" check-visibility="true">
+      <bsp-target>@//:red</bsp-target>
+      <handler-state>
+        <option name="additionalBazelParams" value="--copt=-DSCARLET" />
+      </handler-state>
+    </bsp-state>
+  </configuration>
+</component>

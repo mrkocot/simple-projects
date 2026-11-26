@@ -1,0 +1,8 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Red" type="BazelRunConfigurationType">
+    <bsp-state handler-provider-id="CcRunHandlerProvider" check-visibility="true">
+      <bsp-target>@//:red</bsp-target>
+      <handler-state />
+    </bsp-state>
+  </configuration>
+</component>

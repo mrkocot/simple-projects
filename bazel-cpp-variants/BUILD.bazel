@@ -1,0 +1,19 @@
+load("@rules_cc//cc:defs.bzl", "cc_binary")
+load(":variants.bzl", "scarlet_variant")
+
+cc_binary(
+    name = "blue",
+    srcs = ["colours.cc"],
+    copts = ["-DBLUE"],
+)
+
+cc_binary(
+    name = "red",
+    srcs = ["colours.cc"],
+    copts = ["-DRED"],
+)
+
+scarlet_variant(
+    name = "scarlet",
+    binary = ":red",
+)

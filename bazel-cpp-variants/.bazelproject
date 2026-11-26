@@ -1,0 +1,12 @@
+directories:
+  .
+
+targets:
+  //:blue
+  //:red
+  //:scarlet
+
+import_run_configurations:
+  run/blue.xml
+  run/red.xml
+  run/scarlet.xml
